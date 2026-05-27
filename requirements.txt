@@ -1,0 +1,6 @@
+# CodeInsight-Graph 依赖
+# 核心功能零外部依赖，仅使用 Python 标准库
+# 以下为可选依赖
+
+# AI 问答模块（可选）
+requests>=2.25.0
